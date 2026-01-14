@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeless Vault | Luxury Horology & Fine Jewelry</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --midnight: #0a0e1a; /* Deep Navy */
+            --gold: #d4af37;     /* Classic Gold */
+            --cream: #f9f7f2;
+            --white: #ffffff;
+            --text-dark: #1a1a1a;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--white);
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+
+        h1, h2, h3, .logo {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 1px;
+        }
+
+        /* Navigation */
+        nav {
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--midnight);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            margin-left: 30px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--gold); }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(10, 14, 26, 0.6), rgba(10, 14, 26, 0.6)), 
+                        url('https://images.unsplash.com/photo-1547996160-81dfa63595dd?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 4rem; margin-bottom: 1rem; font-style: italic; }
+        .hero p { font-size: 1.1rem; max-width: 600px; margin-bottom: 2.5rem; font-weight: 300; letter-spacing: 1px; }
+
+        .btn-vault {
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            padding: 15px 40px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            transition: 0.4s;
+        }
+
+        .btn-vault:hover {
+            background: var(--gold);
+            color: var(--midnight);
+        }
+
+        /* Collections Section */
+        .section { padding: 100px 10%; }
+        .center-text { text-align: center; margin-bottom: 60px; }
+        
+        .collection-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .collection-item {
+            position: relative;
+            height: 600px;
+            overflow: hidden;
+            display: flex;
+            align-items: flex-end;
+            padding: 40px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .collection-item img {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            object-fit: cover;
+            z-index: -1;
+            transition: 0.6s;
+        }
+
+        .collection-item:hover img { transform: scale(1.05); }
+
+        /* Trust Section */
+        .trust-banner {
+            background: var(--cream);
+            padding: 60px 10%;
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+        }
+
+        .trust-item h4 { color: var(--gold); margin-bottom: 10px; text-transform: uppercase; }
+
+        /* Products */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .product-card { text-align: center; border: 1px solid transparent; transition: 0.3s; padding: 20px; }
+        .product-card:hover { border-color: var(--cream); }
+        .product-card img { width: 100%; margin-bottom: 20px; }
+        .product-card h3 { font-size: 1rem; margin-bottom: 10px; }
+        .price { color: var(--gold); font-weight: 700; letter-spacing: 1px; }
+
+        footer {
+            background: var(--midnight);
+            color: #666;
+            padding: 80px 10% 40px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .collection-grid { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">TIMELESS VAULT</a>
+        <div class="nav-links">
+            <a href="#horology">Horology</a>
+            <a href="#fine-jewelry">Fine Jewelry</a>
+            <a href="#heritage">Our Heritage</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <p style="text-transform: uppercase; letter-spacing: 4px; margin-bottom: 10px;">Since 1994</p>
+        <h1>The Art of Precision</h1>
+        <p>Curated timepieces and designer jewelry for those who understand that true luxury is eternal.</p>
+        <a href="#shop" class="btn-vault">Enter the Vault</a>
+    </header>
+
+    <section class="trust-banner">
+        <div class="trust-item">
+            <h4>Certified</h4>
+            <p>100% Authenticity Guaranteed</p>
+        </div>
+        <div class="trust-item">
+            <h4>Secure</h4>
+            <p>Insured Door-to-Door Delivery</p>
+        </div>
+        <div class="trust-item">
+            <h4>Global</h4>
+            <p>Sourced from Elite Artisans</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="collection-grid">
+            <a href="#" class="collection-item">
+                <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=800&q=80" alt="Watches">
+                <div>
+                    <h2>Master Horology</h2>
+                    <p>Iconic Automatic Movements</p>
+                </div>
+            </a>
+            <a href="#" class="collection-item">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80" alt="Jewelry">
+                <div>
+                    <h2>Fine Jewelry</h2>
+                    <p>Diamonds & Bespoke Gold</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    
+
+    <section id="shop" class="section" style="background: #fafafa;">
+        <div class="center-text">
+            <h2>The Vault Favorites</h2>
+            <p>A selection of this season's most coveted investments.</p>
+        </div>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=400&q=80" alt="Watch">
+                <h3>Vanguard Chronograph Blue</h3>
+                <div class="price">R18,500.00</div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=400&q=80" alt="Necklace">
+                <h3>18k Gold Petal Pendant</h3>
+                <div class="price">R12,200.00</div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=400&q=80" alt="Rolex">
+                <h3>Oyster Perpetual Datejust</h3>
+                <div class="price">R145,000.00</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h2 style="color: var(--gold); margin-bottom: 20px;">TIMELESS VAULT</h2>
+        <p>Phalaborwa | Sandton | Cape Town</p>
+        <p style="margin-top: 30px; font-size: 0.8rem;">Every piece tells a story. Secure your legacy today.</p>
+        <p style="font-size: 0.7rem; margin-top: 10px;">&copy; 2026 Timeless Vault Horology Group.</p>
+    </footer>
+
+</body>
+</html>
